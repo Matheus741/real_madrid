@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Madrid</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="index.css">
+
+</head>
+
+<body>
+    
+<header class="navbar navbar-expand-lg sticky-top px-2" id="cabecalho">
+        <div class="container">
+            <h1 class="navbar-brand m-0 section-title">Real Madrid</h1>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu-navegacao">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <nav class="navbar-collapse collapse justify-content-end" id="menu-navegacao">
+                <ul class="nav nav-pills d-block d-md-flex">
+                    <li class="nav-item fw-bold">
+                        <a href="#sobre-o-restaurante" class="nav-link">
+                            <i class="bi bi-house-door me-1"></i>
+                            Sobre o Real
+                        </a>
+                    </li>
+                    <li class="nav-item fw-bold">
+                        <a href="#eventos" class="nav-link">
+                            <i class="bi bi-calendar-check me-1"></i>
+                            Eventos
+                        </a>
+                    </li>
+                    <li class="nav-item fw-bold">
+                        <a href="#cardapio" class="nav-link">
+                            <i class="bi bi-card-text me-1"></i>
+                            Treinos
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#fale-conosco" class="nav-link fw-bold">
+                            <i class="bi bi-chat-left me-1"></i>
+                            Fale conosco
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div data-bs-spy="scroll" data-bs-target="cabecalho" data-bs-smooth-scroll="true">
+        <section id="sobre-o-restaurante">
+            <div class="carousel slide" data-bs-ride="carousel" id="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active" data-bs-interval="3000">
+                        <img src="./imagens/real1.png" alt="foto do real madrid">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img src="./imagens/real2.jpg" alt="real">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img src="./imagens/real3.jpg" alt="real">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carousel" class="active" data-bs-slide-to="0"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="2"></button>
+                </div>
+            </div>
+            <div class="pt-5 pb-5">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-5">
+                            <img src="imagens/real.jpg" class="d-block w-100 rounded"
+                                alt="Foto do espaço interno do restaurante">
+                        </div>
+                        <div class="col-md-7 mt-3 mt-md-0">
+                            <h2 class="section-title">Sobre <span class="texte-colored">o Real Madrid</span></h2>
+                            <p class="text-white">Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique enim nobis, quia
+                                temporibus ut nulla aliquam cum suscipit consequatur fuga explicabo impedit ducimus
+                                aliquid quibusdam illum deserunt nostrum veniam. Ipsa.</p>
+                            <h3 class="section-title">Sobre <span class="texte-colored">o espaço no Real Madrid</span></h3>
+                            <p class="text-white">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nihil quam voluptatem et
+                                aliquid. Tempora, omnis ad molestiae saepe praesentium consequuntur earum cumque at
+                                nostrum rerum corrupti totam? Dolorum, odio molestias.</p>
+                            <ul class="text-white">
+                                <li>Item 1</li>
+                                <li>Item 2</li>
+                                <li>Item 3</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="eventos" class="pt-5 pb-5">
+            <div class="container">
+                <div class="row">
+                    <h2 class="section-title text-center">Ocasiões do <span class="texte-colored">Real Madrid</span></h2>
+                </div>
+                <div class="row mt-4">
+                    <div class="col-md-4">
+                        <img src="./imagens/realani.jpg" class="d-block w-100 rounded mb-2">
+                        <h3 class="section-title texte-colored fs-4">
+                            <i class="bi bi-calendar-heart-fill"></i>
+                            Aniversário
+                        </h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolore aspernatur impedit enim
+                            perspiciatis? Ipsam ad temporibus laborum, ab similique deleniti, quaerat dolorum magni
+                            saepe, dicta magnam nobis consequatur odio repellat!</p>
+                    </div>
+                    <div class="col-md-4">
+                        <img src="./imagens/recpreal.jpg" class="d-block w-100 rounded mb-2">
+                        <h3 class="section-title texte-colored">
+                            <i class="bi bi-arrow-through-heart-fill"></i>
+                            Recepção 
+                        </h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolore aspernatur impedit enim
+                            perspiciatis? Ipsam ad temporibus laborum, ab similique deleniti, quaerat dolorum magni
+                            saepe, dicta magnam nobis consequatur odio repellat!</p>
+                    </div>
+                    <div class="col-md-4">
+                        <img src="./imagens/confrareal.jpg" class="d-block w-100 rounded mb-2">
+                        <h3 class="section-title texte-colored">
+                            <i class="bi bi-people-fill"></i>
+                            Confraternizações
+                        </h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolore aspernatur impedit enim
+                            perspiciatis? Ipsam ad temporibus laborum, ab similique deleniti, quaerat dolorum magni
+                            saepe, dicta magnam nobis consequatur odio repellat!</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <section id="cardapio" class="pt-5 pb-5">
+            <div class="container">
+                <div class="row ">
+                    <h2 class="section-title text-center mb-5">
+                        Nosso <span class="texte-colored">Elenco</span>
+                    </h2>
+                </div>
+                <div class="row">
+                    <aside class="col-md-2">
+                        <nav class="nav nav-pills flex-column nav-cardapio">
+                            <button type="button" data-bs-toggle="tab" data-bs-target="#bebidas-sem-alcool"
+                                class="fw-bold text-start nav-link texte-colored active">Elenco Atual</button>
+                            <button type="button" data-bs-toggle="tab" data-bs-target="#bebidas-alcoolicas"
+                                class="fw-bold text-start nav-link texte-colored">Champions</button>
+                            <button type="button" data-bs-toggle="tab" data-bs-target="#entradas"
+                                class="fw-bold text-start nav-link texte-colored">Presidente</button>
+                            <button type="button" data-bs-toggle="tab" data-bs-target="#pratos-principais"
+                                class="fw-bold text-start nav-link texte-colored">Contratações</button>
+                            <button type="button" data-bs-toggle="tab" data-bs-target="#sobremesas"
+                                class="fw-bold text-start nav-link texte-colored">Técnicos</button>
+                        </nav>
+                    </aside>
+                    <div class="col-md-10">
+                        <div class="tab-content">
+                            <div class="tab-pane active" id="bebidas-sem-alcool">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="imagens/elenco.jpg"
+                                            alt="Coca-Cola">
+                                        <h5 class="texte-colored fw-bold mt-2">Elenco</h5>
+                                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="imagens/elenco.jpg" alt="elenco">
+                                        <h5 class="texte-colored fw-bold mt-2">Elenco</h5>
+                                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="imagens/elenco.jpg" alt="elenco">
+                                        <h5 class="texte-colored fw-bold mt-2">Elenco</h5>
+                                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="imagens/elenco.jpg" alt="elenco">
+                                        <h5 class="texte-colored fw-bold mt-2">Elenco</h5>
+                                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="imagens/elenco.jpg" alt="elenco">
+                                        <h5 class="texte-colored fw-bold mt-2">Elenco</h5>
+                                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="imagens/elenco.jpg" alt="elenco">
+                                        <h5 class="texte-colored fw-bold mt-2">Elenco</h5>
+                                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="tab-pane" id="bebidas-alcoolicas">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="imagens/champions.jpg"
+                                            alt="champions">
+                                        <h5 class="texte-colored fw-bold mt-2">Champions</h5>
+                                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="imagens/champions.jpg" alt="champions">
+                                        <h5 class="texte-colored fw-bold mt-2">Champions</h5>
+                                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="tab-pane" id="entradas">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="imagens/presreal.jpg"
+                                            alt="presidente">
+                                        <h5 class="texte-colored fw-bold mt-2">Presidente</h5>
+                                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="imagens/presreal.jpg" alt="presidente">
+                                        <h5 class="texte-colored fw-bold mt-2">Presidente</h5>
+                                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="imagens/presreal.jpg" alt="presidente">
+                                        <h5 class="texte-colored fw-bold mt-2">Presidente</h5>
+                                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="imagens/presreal.jpg" alt="presidente" >
+                                        <h5 class="texte-colored fw-bold mt-2">Presidente</h5>
+                                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                                    </div>
+
+                                </div>
+                            </div>
+
+
+                            <div class="tab-pane" id="pratos-principais">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="imagens/ctr.jpg" alt="contratações">
+                                        <h5 class="texte-colored fw-bold mt-2">Contratações</h5>
+                                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="imagens/ctr.jpg" alt="contratações">
+                                        <h5 class="texte-colored fw-bold mt-2">Contratações</h5>
+                                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="imagens/ctr.jpg" alt="contratações">
+                                        <h5 class="texte-colored fw-bold mt-2">Contratações</h5>
+                                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="imagens/ctr.jpg" alt="contratações">
+                                        <h5 class="texte-colored fw-bold mt-2">Contratações</h5>
+                                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="imagens/ctr.jpg" alt="contratações">
+                                        <h5 class="texte-colored fw-bold mt-2">Contratações<h5>
+                                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="imagens/ctr.jpg" alt="contratações">
+                                        <h5 class="texte-colored fw-bold mt-2">Contratações</h5>
+                                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                                    </div>
+
+
+                                </div>
+                            </div>
+
+                            <div class="tab-pane" id="sobremesas">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="imagens/tec1.jpg" alt="técnicos">
+                                        <h5 class="texte-colored fw-bold mt-2">Xabi Alonso</h5>
+                                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="imagens/tec2.jpg" alt="técnicos">
+                                        <h5 class="texte-colored fw-bold mt-2">Carlo Ancelotti</h5>
+                                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        <section id="fale-conosco" class="pt-5 pb-5">
+            <div class="container">
+                <div class="row">
+                    <h2 class="section-title text-center">Fale <span class="texte-colored">Conosco</span></h2>
+                </div>
+                <div class="row">
+                  <div class="col-md-7 mb-5">
+                    <form>
+                        <div class="mb-3">
+                            <label for="nome" class="form label fw-bold texte-colored">Seu nome</label>
+                            <input type="text" id="nome" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form label fw-bold texte-colored">Seu E-mail</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="telefone"  class="form label fw-bold texte-colored">Seu telefone (opcional)</label>
+                            <input type="tel" id="telefone" class="form-control">
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensagem" class="form label fw-bold texte-colored">Sua mensagem</label>
+                            <textarea class="form-control" id="mensagem" required></textarea>
+                        </div>
+                        <button type="submit" class="btn fw-bold">Enviar</button>
+                    </form>
+                  </div>
+                  <div class="col-md-5">
+                    <div class="row">
+                        <h3 class="section-title fs-4 texte-colored">
+                            <i class="bi bi-hand-thumbs-up-fill"></i>
+                            Redes sociais</h3>
+                        <ul class="social-links">
+                            <li class="fs-5">
+                                <a href="#">
+                                    <i class="bi bi-facebook texte-colored"></i>
+                                </a>
+                            </li>
+                             <li class="fs-5 ms-1 me-1">
+                                <a href="#">
+                                    <i class="bi bi-instagram texte-colored"></i>
+                                </a>
+                            </li>
+                             <li class="fs-5">
+                                <a href="#">
+                                    <i class="bi bi-whatsapp texte-colored"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="row mt-4">
+                       <h3 class="section-title fs-4 texte-colored">
+                        <i class="bi bi-cursor-fill"></i>
+                        Endereço
+                       </h3>
+                       <p>
+                        Rua Madrid Exemplo n° 145, Bairro Espanha - Espanha - ESP
+                       </p>
+                    </div>
+                  </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
